@@ -1,0 +1,21 @@
+account_id,account_name,industry,customer_segment
+A001,Gamma Inc,Manufacturing,Enterprise
+A002,Acme LLC,Manufacturing,Enterprise
+A003,RFNR Solutions,Healthcare,Enterprise
+A004,FX Holdings,Retail,SMB
+A005,App Group,Manufacturing,Mid-Market
+A006,FX Systems,Manufacturing,SMB
+A007,Gamma Solutions,Financial Services,Enterprise
+A008,SMK LLC,Manufacturing,Enterprise
+A009,RB Inc,Financial Services,Enterprise
+A010,Acme Corp,Financial Services,SMB
+A011,Beta Solutions,Financial Services,Mid-Market
+A012,Ale Inc,Healthcare,Mid-Market
+A013,Dog Solutions,Retail,Mid-Market
+A014,SMK LLC,Financial Services,Enterprise
+A015,Mark Holdings,Healthcare,Enterprise
+A016,FX Systems,Manufacturing,SMB
+A017,Beta Group,Technology,Enterprise
+A018,Ale Group,Technology,Mid-Market
+A019,SMK Holdings,Technology,Mid-Market
+A020,SMK Group,Healthcare,Mid-Market

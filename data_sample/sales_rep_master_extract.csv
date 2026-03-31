@@ -1,0 +1,6 @@
+sales_rep_id,rep_name,manager_name,territory,hire_date
+SR-10,Ana Flores,Carlos Rey,LATAM,2022-03-01
+SR-11,Bruno Costa,Carlos Rey,LATAM,2023-05-15
+SR-12,Dana White,Julia Chen,NORAM,2021-11-01
+SR-13,Evan Grant,Julia Chen,NORAM,2022-08-20
+SR-14,Fiona Lee,Raj Patel,EMEA,2023-01-10
